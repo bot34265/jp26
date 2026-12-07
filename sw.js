@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = 'jp26-guide-v11-pwa-2';
+﻿const CACHE_NAME = 'jp26-guide-v11-pwa-3';
 const ASSETS = [
   './',
   './index.html',
